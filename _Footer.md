@@ -1,2 +1,0 @@
-##Neoclassicism
-*Jaques Louis David*
